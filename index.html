@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zenvy Player</title>
+  <style>
+    body {
+      background: #0f0f0f;
+      color: white;
+      text-align: center;
+      font-family: sans-serif;
+    }
+    .player {
+      margin-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      background: #1db954;
+      border: none;
+      color: white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Zenvy 🎵</h1>
+
+<div class="player">
+  <audio id="audio"></audio>
+
+  <button onclick="play()">Play</button>
+  <button onclick="pause()">Pause</button>
+</div>
+
+<script>
+  const audio = document.getElementById("audio");
+
+  function play() {
+    audio.src = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+    audio.play();
+  }
+
+  function pause() {
+    audio.pause();
+  }
+</script>
+
+</body>
+</html>
